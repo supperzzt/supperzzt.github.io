@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>我的第一篇博客</title>
+    <url>/2026/07/03/hello/</url>
+    <content><![CDATA[<p>👋 你好，我是 zzt，一名计算机专业的大三学生。</p>
+<p>这是我用 Hexo 搭建的第一个个人网站，也是我的第一篇正式博客。建这个网站，主要想做三件事：</p>
+<ul>
+<li>记录自己的学习过程</li>
+<li>展示做过的项目</li>
+<li>为未来的实习做准备</li>
+</ul>
+<h2 id="我目前在学习什么"><a href="#我目前在学习什么" class="headerlink" title="我目前在学习什么"></a>我目前在学习什么</h2><ul>
+<li>C++ 基础与进阶</li>
+<li>Web 开发与前端基础</li>
+<li>项目实践</li>
+</ul>
+<h2 id="接下来想完成的目标"><a href="#接下来想完成的目标" class="headerlink" title="接下来想完成的目标"></a>接下来想完成的目标</h2><ul>
+<li>做出第一个完整的五子棋小游戏项目</li>
+<li>继续学习 C++ 与 Qt</li>
+<li>搭建并完善自己的作品集网站</li>
+<li>寻找第一份实习机会</li>
+</ul>
+<h2 id="正在进行中的项目"><a href="#正在进行中的项目" class="headerlink" title="正在进行中的项目"></a>正在进行中的项目</h2><h3 id="五子棋小游戏"><a href="#五子棋小游戏" class="headerlink" title="五子棋小游戏"></a>五子棋小游戏</h3><p>一个基于编程实现的五子棋游戏，目前的目标是：</p>
+<ul>
+<li>实现基础对战逻辑</li>
+<li>后续支持人机对战</li>
+<li>整理成可以展示的作品</li>
+</ul>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这是我开始记录成长的第一步。未来我会在这里持续更新学习笔记和项目进展。</p>
+<p>想了解我更多，可以看看<a href="/about/">关于我</a>页面。</p>
+]]></content>
+      <categories>
+        <category>博客</category>
+      </categories>
+      <tags>
+        <tag>个人成长</tag>
+        <tag>C++</tag>
+        <tag>Hexo</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我的毕业设计：基于Qt的游戏音效素材播放管理系统的设计与实现</title>
+    <url>/2026/12/24/graduation-project/</url>
+    <content><![CDATA[<p>这是我正在做的本科毕业设计，题目是 <strong>《基于 Qt 的游戏音效素材播放管理系统的设计与实现》</strong>。目前已经完成开题和中期检查，正在进入系统的实现与测试阶段。</p>
+<h2 id="为什么做这个课题"><a href="#为什么做这个课题" class="headerlink" title="为什么做这个课题"></a>为什么做这个课题</h2><p>很多玩家在游戏开黑时，会想把音乐、BGM 或者整活音效分享给队友。但游戏语音软件的麦克风通道只采集物理麦克风，普通播放器的声音走的是扬声器通路，两者在系统层面是分开的。</p>
+<p>常见的替代方案各有问题：</p>
+<ul>
+<li>用音箱外放：麦克风会把环境声、回声一起收进去，音质差，还容易啸叫</li>
+<li>把耳机贴近麦克风：操作麻烦，音质不稳定</li>
+<li>手动配置虚拟声卡：可行，但设备选择、采样率、混音比例都要自己调，门槛比较高</li>
+</ul>
+<p>所以这个课题想做的事情很明确：<strong>做一个配置透明、可自行排查问题的桌面工具，把音乐&#x2F;音效和麦克风语音混合后送进语音软件的输入通道。</strong></p>
+<h2 id="系统目标"><a href="#系统目标" class="headerlink" title="系统目标"></a>系统目标</h2><p>系统面向 Windows 平台，使用 <strong>C++、Qt6 和 VB-Cable 虚拟声卡</strong> 实现，不涉及底层驱动开发。</p>
+<p>整体音频链路可以概括为：</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">音乐 / 音效</span><br><span class="line">   ├──→ 本地监听（只让操作者听到纯音乐）</span><br><span class="line">   └──→ 混音器 ←── 麦克风采集</span><br><span class="line">            ↓</span><br><span class="line">      PCM 混音与限幅</span><br><span class="line">            ↓</span><br><span class="line">       CABLE Input</span><br><span class="line">            ↓</span><br><span class="line">  VB-Cable CABLE Output</span><br><span class="line">            ↓</span><br><span class="line">     游戏语音软件采集</span><br></pre></td></tr></table></figure>
+
+<p>这里有两个关键点：</p>
+<ol>
+<li><strong>音乐先分流</strong>：本地监听听到的是纯音乐，不包含自己的麦克风声音，避免回声感。</li>
+<li><strong>混音在应用层完成</strong>：两路 PCM 数据统一采样率和声道数后逐帧相加，再做限幅，避免叠加后削波爆音。</li>
+</ol>
+<h2 id="六个核心模块"><a href="#六个核心模块" class="headerlink" title="六个核心模块"></a>六个核心模块</h2><h3 id="1-素材管理"><a href="#1-素材管理" class="headerlink" title="1. 素材管理"></a>1. 素材管理</h3><p>导入 mp3、wav 等常见格式的音效和音乐，提取并保存文件名、时长、格式、分类、标签等元信息；支持按照名称搜索、按分类和标签筛选，以及试听、重命名和删除。</p>
+<h3 id="2-播放控制"><a href="#2-播放控制" class="headerlink" title="2. 播放控制"></a>2. 播放控制</h3><p>支持播放、暂停、停止、上一首&#x2F;下一首、进度显示与跳转、音量调节，并维护播放列表。</p>
+<h3 id="3-混音控制"><a href="#3-混音控制" class="headerlink" title="3. 混音控制"></a>3. 混音控制</h3><p>音乐与麦克风两路独立音量，实时调节混音比例；混音前统一采样率与声道数；对混音结果进行防削波处理。</p>
+<h3 id="4-本地监听"><a href="#4-本地监听" class="headerlink" title="4. 本地监听"></a>4. 本地监听</h3><p>把音乐音频分流到本地默认输出设备，独立控制监听音量，并提供开关；麦克风不进入本地监听通路。</p>
+<h3 id="5-热键与设置"><a href="#5-热键与设置" class="headerlink" title="5. 热键与设置"></a>5. 热键与设置</h3><p>注册全局热键，支持在游戏窗口处于前台时触发播放、暂停等操作；检测 VB-Cable 设备是否安装，缺失时给出提示和安装引导。</p>
+<h3 id="6-数据持久化"><a href="#6-数据持久化" class="headerlink" title="6. 数据持久化"></a>6. 数据持久化</h3><p>使用 SQLite 保存素材元数据、分类、标签、播放列表、热键和用户配置，程序重启后可以恢复。</p>
+<h2 id="技术选型"><a href="#技术选型" class="headerlink" title="技术选型"></a>技术选型</h2><table>
+<thead>
+<tr>
+<th>部分</th>
+<th>选型</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开发语言</td>
+<td>C++</td>
+</tr>
+<tr>
+<td>界面框架</td>
+<td>Qt Widgets</td>
+</tr>
+<tr>
+<td>音频播放</td>
+<td>Qt Multimedia（QMediaPlayer）</td>
+</tr>
+<tr>
+<td>麦克风采集</td>
+<td>QAudioSource</td>
+</tr>
+<tr>
+<td>音频输出</td>
+<td>QAudioSink</td>
+</tr>
+<tr>
+<td>混音处理</td>
+<td>应用层 PCM 逐帧相加 + 限幅</td>
+</tr>
+<tr>
+<td>数据库</td>
+<td>SQLite</td>
+</tr>
+<tr>
+<td>虚拟声卡</td>
+<td>VB-Cable（运行时外部依赖）</td>
+</tr>
+<tr>
+<td>目标平台</td>
+<td>Windows 10 &#x2F; 11</td>
+</tr>
+</tbody></table>
+<h2 id="为什么选择-VB-Cable"><a href="#为什么选择-VB-Cable" class="headerlink" title="为什么选择 VB-Cable"></a>为什么选择 VB-Cable</h2><p>常见的商业产品如 Soundpad 会使用自研驱动，把音频直接注入录音设备。这种方案对终端用户来说“装完即用”，但实现是黑盒，出了问题很难排查。</p>
+<p>这个课题选择的是 <strong>Qt 应用层 + VB-Cable 虚拟声卡</strong> 的路线：</p>
+<ul>
+<li>不需要开发驱动，符合本科毕业设计的工作量</li>
+<li>系统在操作系统看来只是一个普通的播放器，只是输出设备指定为 <code>CABLE Input</code></li>
+<li>设备选择、混音比例、监听开关都在应用层可控</li>
+<li>出现无声或爆音时，可以沿着音频链路逐段定位问题</li>
+</ul>
+<h2 id="当前进度"><a href="#当前进度" class="headerlink" title="当前进度"></a>当前进度</h2><ul>
+<li>2026 年 10 月：完成开题答辩</li>
+<li>2026 年 12 月：完成中期检查</li>
+<li>现在：进入系统实现与测试阶段，按模块推进素材管理、播放控制、混音、本地监听、热键与持久化功能</li>
+</ul>
+<p>后续要完成的工作还包括：功能测试、端到端延迟与 CPU 占用等性能测试、毕业设计论文、测试报告，以及答辩 PPT 和演示视频。</p>
+<h2 id="和之前项目的关系"><a href="#和之前项目的关系" class="headerlink" title="和之前项目的关系"></a>和之前项目的关系</h2><p>我之前做过一个更简单的桌面工具 <strong>KillSoundHelper</strong>，主要用来管理击杀音效。它让我第一次完整走了一遍 Qt 项目从开发、打包到发布的过程。</p>
+<p>这次的毕业设计会在同样的音频主题上走得更远：不只是播放音效，而是把<strong>素材管理、实时混音、虚拟声卡路由、本地监听和持久化</strong>串成一条完整的音频链路，同时需要更系统地考虑线程、缓冲区和异常处理。</p>
+<p>KillSoundHelper 的代码和发布版本仍然可以在 GitHub 查看：</p>
+<ul>
+<li><a href="https://github.com/supperzzt/KillSoundHelper">supperzzt&#x2F;KillSoundHelper</a></li>
+<li><a href="https://github.com/supperzzt/KillSoundHelper/releases/latest">KillSoundHelper V1.0 Release</a></li>
+</ul>
+<h2 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h2><p>这个课题是我第一次认真处理“实时音频”这种对延迟和稳定性有要求的问题，也是在毕业前对自己工程能力的一次完整检验。后续会把实现过程中遇到的问题、音频链路的设计和测试结果继续更新到这里。</p>
+]]></content>
+      <categories>
+        <category>毕业设计</category>
+      </categories>
+      <tags>
+        <tag>C++</tag>
+        <tag>毕业设计</tag>
+        <tag>Qt</tag>
+        <tag>VB-Cable</tag>
+        <tag>SQLite</tag>
+      </tags>
+  </entry>
+</search>
