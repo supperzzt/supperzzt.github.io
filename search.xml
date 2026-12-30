@@ -1,45 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>我的第一篇博客</title>
-    <url>/2026/07/03/hello/</url>
-    <content><![CDATA[<p>👋 你好，我是 zzt，一名计算机专业的大三学生。</p>
-<p>这是我用 Hexo 搭建的第一个个人网站，也是我的第一篇正式博客。建这个网站，主要想做三件事：</p>
-<ul>
-<li>记录自己的学习过程</li>
-<li>展示做过的项目</li>
-<li>为未来的实习做准备</li>
-</ul>
-<h2 id="我目前在学习什么"><a href="#我目前在学习什么" class="headerlink" title="我目前在学习什么"></a>我目前在学习什么</h2><ul>
-<li>C++ 基础与进阶</li>
-<li>Web 开发与前端基础</li>
-<li>项目实践</li>
-</ul>
-<h2 id="接下来想完成的目标"><a href="#接下来想完成的目标" class="headerlink" title="接下来想完成的目标"></a>接下来想完成的目标</h2><ul>
-<li>做出第一个完整的五子棋小游戏项目</li>
-<li>继续学习 C++ 与 Qt</li>
-<li>搭建并完善自己的作品集网站</li>
-<li>寻找第一份实习机会</li>
-</ul>
-<h2 id="正在进行中的项目"><a href="#正在进行中的项目" class="headerlink" title="正在进行中的项目"></a>正在进行中的项目</h2><h3 id="五子棋小游戏"><a href="#五子棋小游戏" class="headerlink" title="五子棋小游戏"></a>五子棋小游戏</h3><p>一个基于编程实现的五子棋游戏，目前的目标是：</p>
-<ul>
-<li>实现基础对战逻辑</li>
-<li>后续支持人机对战</li>
-<li>整理成可以展示的作品</li>
-</ul>
-<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这是我开始记录成长的第一步。未来我会在这里持续更新学习笔记和项目进展。</p>
-<p>想了解我更多，可以看看<a href="/about/">关于我</a>页面。</p>
-]]></content>
-      <categories>
-        <category>博客</category>
-      </categories>
-      <tags>
-        <tag>个人成长</tag>
-        <tag>C++</tag>
-        <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>我的毕业设计：基于Qt的游戏音效素材播放管理系统的设计与实现</title>
     <url>/2026/12/24/graduation-project/</url>
     <content><![CDATA[<blockquote>
@@ -133,11 +94,50 @@
         <category>毕业设计</category>
       </categories>
       <tags>
-        <tag>C++</tag>
         <tag>毕业设计</tag>
         <tag>Qt</tag>
+        <tag>C++</tag>
         <tag>VB-Cable</tag>
         <tag>SQLite</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>我的第一篇博客</title>
+    <url>/2026/07/03/hello/</url>
+    <content><![CDATA[<p>👋 你好，我是 zzt，一名计算机专业的大三学生。</p>
+<p>这是我用 Hexo 搭建的第一个个人网站，也是我的第一篇正式博客。建这个网站，主要想做三件事：</p>
+<ul>
+<li>记录自己的学习过程</li>
+<li>展示做过的项目</li>
+<li>为未来的实习做准备</li>
+</ul>
+<h2 id="我目前在学习什么"><a href="#我目前在学习什么" class="headerlink" title="我目前在学习什么"></a>我目前在学习什么</h2><ul>
+<li>C++ 基础与进阶</li>
+<li>Web 开发与前端基础</li>
+<li>项目实践</li>
+</ul>
+<h2 id="接下来想完成的目标"><a href="#接下来想完成的目标" class="headerlink" title="接下来想完成的目标"></a>接下来想完成的目标</h2><ul>
+<li>做出第一个完整的五子棋小游戏项目</li>
+<li>继续学习 C++ 与 Qt</li>
+<li>搭建并完善自己的作品集网站</li>
+<li>寻找第一份实习机会</li>
+</ul>
+<h2 id="正在进行中的项目"><a href="#正在进行中的项目" class="headerlink" title="正在进行中的项目"></a>正在进行中的项目</h2><h3 id="五子棋小游戏"><a href="#五子棋小游戏" class="headerlink" title="五子棋小游戏"></a>五子棋小游戏</h3><p>一个基于编程实现的五子棋游戏，目前的目标是：</p>
+<ul>
+<li>实现基础对战逻辑</li>
+<li>后续支持人机对战</li>
+<li>整理成可以展示的作品</li>
+</ul>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这是我开始记录成长的第一步。未来我会在这里持续更新学习笔记和项目进展。</p>
+<p>想了解我更多，可以看看<a href="/about/">关于我</a>页面。</p>
+]]></content>
+      <categories>
+        <category>博客</category>
+      </categories>
+      <tags>
+        <tag>C++</tag>
+        <tag>个人成长</tag>
+        <tag>Hexo</tag>
       </tags>
   </entry>
 </search>

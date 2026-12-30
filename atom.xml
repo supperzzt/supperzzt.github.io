@@ -16,9 +16,9 @@
       <name>天少</name>
     </author>
     <category term="毕业设计" scheme="https://supperzzt.github.io/categories/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1/"/>
-    <category term="C++" scheme="https://supperzzt.github.io/tags/C/"/>
     <category term="毕业设计" scheme="https://supperzzt.github.io/tags/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1/"/>
     <category term="Qt" scheme="https://supperzzt.github.io/tags/Qt/"/>
+    <category term="C++" scheme="https://supperzzt.github.io/tags/C/"/>
     <category term="VB-Cable" scheme="https://supperzzt.github.io/tags/VB-Cable/"/>
     <category term="SQLite" scheme="https://supperzzt.github.io/tags/SQLite/"/>
     <content>
@@ -36,8 +36,8 @@
       <name>天少</name>
     </author>
     <category term="博客" scheme="https://supperzzt.github.io/categories/%E5%8D%9A%E5%AE%A2/"/>
-    <category term="个人成长" scheme="https://supperzzt.github.io/tags/%E4%B8%AA%E4%BA%BA%E6%88%90%E9%95%BF/"/>
     <category term="C++" scheme="https://supperzzt.github.io/tags/C/"/>
+    <category term="个人成长" scheme="https://supperzzt.github.io/tags/%E4%B8%AA%E4%BA%BA%E6%88%90%E9%95%BF/"/>
     <category term="Hexo" scheme="https://supperzzt.github.io/tags/Hexo/"/>
     <content>
       <![CDATA[<p>👋 你好，我是 zzt，一名计算机专业的大三学生。</p><p>这是我用 Hexo 搭建的第一个个人网站，也是我的第一篇正式博客。建这个网站，主要想做三件事：</p><ul><li>记录自己的学习过程</li><li>展示做过的项目</li><li>为未来的实习做准备</li></ul><h2 id="我目前在学习什么"><a href="#我目前在学习什么" class="headerlink" title="我目前在学习什么"></a>我目前在学习什么</h2><ul><li>C++ 基础与进阶</li><li>Web 开发与前端基础</li><li>项目实践</li></ul><h2 id="接下来想完成的目标"><a href="#接下来想完成的目标" class="headerlink" title="接下来想完成的目标"></a>接下来想完成的目标</h2><ul><li>做出第一个完整的五子棋小游戏项目</li><li>继续学习 C++ 与 Qt</li><li>搭建并完善自己的作品集网站</li><li>寻找第一份实习机会</li></ul><h2 id="正在进行中的项目"><a href="#正在进行中的项目" class="headerlink" title="正在进行中的项目"></a>正在进行中的项目</h2><h3 id="五子棋小游戏"><a href="#五子棋小游戏" class="headerlink" title="五子棋小游戏"></a>五子棋小游戏</h3><p>一个基于编程实现的五子棋游戏，目前的目标是：</p><ul><li>实现基础对战逻辑</li><li>后续支持人机对战</li><li>整理成可以展示的作品</li></ul><h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>这是我开始记录成长的第一步。未来我会在这里持续更新学习笔记和项目进展。</p><p>想了解我更多，可以看看<a href="/about/">关于我</a>页面。</p>]]>
