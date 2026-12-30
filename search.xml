@@ -42,7 +42,10 @@
   <entry>
     <title>我的毕业设计：基于Qt的游戏音效素材播放管理系统的设计与实现</title>
     <url>/2026/12/24/graduation-project/</url>
-    <content><![CDATA[<p>这是我正在做的本科毕业设计，题目是 <strong>《基于 Qt 的游戏音效素材播放管理系统的设计与实现》</strong>。目前已经完成开题和中期检查，正在进入系统的实现与测试阶段。</p>
+    <content><![CDATA[<blockquote>
+<p><strong>2026-12-30 更新：AudioBoard v1.0.0 已发布。</strong><br><a href="https://github.com/supperzzt/supperzzt.github.io/releases/download/v1.0.0/AudioBoard_Setup_v1.0.exe">下载 Windows 安装包</a>（约 35.4 MB） · <a href="https://github.com/supperzzt/supperzzt.github.io/releases/tag/v1.0.0">GitHub Release</a> · <a href="/downloads/AudioBoard_Setup_v1.0.exe.sha256">SHA-256 校验值</a></p>
+</blockquote>
+<p>这是我正在做的本科毕业设计，题目是 <strong>《基于 Qt 的游戏音效素材播放管理系统的设计与实现》</strong>。目前已经完成开题和中期检查，正在进入系统的实现与测试阶段。</p>
 <h2 id="为什么做这个课题"><a href="#为什么做这个课题" class="headerlink" title="为什么做这个课题"></a>为什么做这个课题</h2><p>很多玩家在游戏开黑时，会想把音乐、BGM 或者整活音效分享给队友。但游戏语音软件的麦克风通道只采集物理麦克风，普通播放器的声音走的是扬声器通路，两者在系统层面是分开的。</p>
 <p>常见的替代方案各有问题：</p>
 <ul>
@@ -124,13 +127,6 @@
 <li>现在：进入系统实现与测试阶段，按模块推进素材管理、播放控制、混音、本地监听、热键与持久化功能</li>
 </ul>
 <p>后续要完成的工作还包括：功能测试、端到端延迟与 CPU 占用等性能测试、毕业设计论文、测试报告，以及答辩 PPT 和演示视频。</p>
-<h2 id="和之前项目的关系"><a href="#和之前项目的关系" class="headerlink" title="和之前项目的关系"></a>和之前项目的关系</h2><p>我之前做过一个更简单的桌面工具 <strong>KillSoundHelper</strong>，主要用来管理击杀音效。它让我第一次完整走了一遍 Qt 项目从开发、打包到发布的过程。</p>
-<p>这次的毕业设计会在同样的音频主题上走得更远：不只是播放音效，而是把<strong>素材管理、实时混音、虚拟声卡路由、本地监听和持久化</strong>串成一条完整的音频链路，同时需要更系统地考虑线程、缓冲区和异常处理。</p>
-<p>KillSoundHelper 的代码和发布版本仍然可以在 GitHub 查看：</p>
-<ul>
-<li><a href="https://github.com/supperzzt/KillSoundHelper">supperzzt&#x2F;KillSoundHelper</a></li>
-<li><a href="https://github.com/supperzzt/KillSoundHelper/releases/latest">KillSoundHelper V1.0 Release</a></li>
-</ul>
 <h2 id="最后"><a href="#最后" class="headerlink" title="最后"></a>最后</h2><p>这个课题是我第一次认真处理“实时音频”这种对延迟和稳定性有要求的问题，也是在毕业前对自己工程能力的一次完整检验。后续会把实现过程中遇到的问题、音频链路的设计和测试结果继续更新到这里。</p>
 ]]></content>
       <categories>
