@@ -1,0 +1,219 @@
+/* 打赏支持页面 */
+.support-page {
+  --support-blue: #2e75b6;
+  --support-green: #10b981;
+  --support-ink: #1f2937;
+  --support-muted: #64748b;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 46px 48px 34px;
+  border: 1px solid rgba(46, 117, 182, 0.12);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 90% 4%, rgba(16, 185, 129, 0.16), transparent 30%),
+    radial-gradient(circle at 4% 100%, rgba(46, 117, 182, 0.14), transparent 34%),
+    linear-gradient(135deg, #f6faff 0%, #f2fbf7 100%);
+  box-shadow: 0 18px 50px rgba(31, 56, 100, 0.08);
+  color: var(--support-ink);
+}
+
+.support-page .support-hero {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.support-page .support-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--support-blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.support-page .support-hero h2 {
+  margin: 0 0 12px;
+  padding: 0;
+  border: none;
+  color: #1f3864;
+  font-size: clamp(24px, 3.4vw, 32px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.support-page .support-hero p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #56677f;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.support-page .support-card {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  padding: 32px 36px;
+  border: 1px solid rgba(203, 213, 225, 0.65);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 12px 30px rgba(31, 56, 100, 0.08);
+}
+
+.support-page .support-qr-wrap {
+  flex: 0 0 258px;
+  max-width: 258px;
+  text-align: center;
+}
+
+.support-page .support-qr {
+  display: block;
+  width: 100%;
+  max-width: 258px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.16);
+}
+
+.support-page .support-qr-tip {
+  margin: 12px 0 0;
+  color: var(--support-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.support-page .support-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.support-page .support-counter {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 10px 18px;
+  border: 1px solid #cfe3f8;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #eff6ff, #ecfdf5);
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.support-page .support-count-num {
+  display: inline-block;
+  min-width: 1.1em;
+  color: var(--support-blue);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.support-page .support-count-note {
+  margin: 10px 0 0;
+  color: #7b8798;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.support-page .support-notes {
+  display: grid;
+  gap: 13px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.support-page .support-notes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.support-page .support-note-icon {
+  display: inline-flex;
+  flex: 0 0 24px;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: #e8f3ff;
+  color: var(--support-blue);
+  font-size: 12px;
+}
+
+.support-page .support-foot {
+  margin: 24px 0 0;
+  color: #6b7c93;
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .support-page {
+    padding: 34px 24px 26px;
+    border-radius: 20px;
+  }
+
+  .support-page .support-card {
+    gap: 28px;
+    padding: 28px 24px;
+  }
+
+  .support-page .support-qr-wrap {
+    flex-basis: 236px;
+    max-width: 236px;
+  }
+
+  .support-page .support-qr {
+    max-width: 236px;
+  }
+}
+
+@media (max-width: 620px) {
+  .support-page {
+    padding: 30px 18px 24px;
+  }
+
+  .support-page .support-card {
+    flex-direction: column;
+    gap: 24px;
+    padding: 26px 20px;
+  }
+
+  .support-page .support-qr-wrap {
+    flex-basis: auto;
+    width: min(100%, 250px);
+    max-width: 250px;
+  }
+
+  .support-page .support-qr {
+    max-width: 250px;
+  }
+
+  .support-page .support-info {
+    width: 100%;
+    text-align: center;
+  }
+
+  .support-page .support-counter {
+    justify-content: center;
+  }
+
+  .support-page .support-notes {
+    text-align: left;
+  }
+}
